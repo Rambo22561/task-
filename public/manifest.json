@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "JANAN AI — Smart Task Manager",
+  "short_name": "JANAN AI",
+  "description": "Smart task manager and personal AI assistant with natural language, voice input, reminders, and scheduling.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b0e14",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

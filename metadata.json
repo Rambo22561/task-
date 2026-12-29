@@ -1,0 +1,6 @@
+{
+  "name": "JANAN AI",
+  "description": "Smart task manager and personal AI assistant with natural language task extraction, voice input, reminders, and intelligent scheduling.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
